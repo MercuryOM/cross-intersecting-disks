@@ -1,0 +1,4 @@
+con-ron: accepted 17803 declarations, 3 axioms justified by the solution full.ndjson (30582 declarations accepted) (--verified)
+con-ron: axiom AuditG.solution justified by the solution
+con-ron: axiom AuditG.tight justified by the solution
+con-ron: axiom AuditG.both justified by the solution

@@ -1,0 +1,7 @@
+partial Poly G.Poly.clip._unsafe_rec
+duplicate G.vec.eq_1 Vertex Sphere sameType=true sameProof=true fullRecord=true
+1674 unique local names
+G.Poly.clip._unsafe_rec partial=true unsafe=false type=G.Poly.V -> G.Poly.V -> Int -> G.Poly.Fr -> G.Poly.Fr -> (List.{0} G.Poly.Row) -> Bool
+direct reference to G.Poly.clip._unsafe_rec by G.Poly.clip._unsafe_rec
+G.Poly.clip partial=false unsafe=false type=G.Poly.V -> G.Poly.V -> Int -> G.Poly.Fr -> G.Poly.Fr -> (List.{0} G.Poly.Row) -> Bool
+G.vec.eq_1 partial=false unsafe=false type=forall (a : Real) (b : Real) (c : Real), Eq.{1} G.Space (G.vec a b c) (WithLp.toLp.{0} (OfNat.ofNat.{0} ENNReal 2 (instOfNatAtLeastTwo.{0} ENNReal 2 (AddMonoidWithOne.toNatCast.{0} ENNReal (AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne)) G.pt._proof_1)) ((Fin (OfNat.ofNat.{0} Nat 3 (instOfNatNat 3))) -> Real) (Matrix.vecCons.{0} Real (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) a (Matrix.vecCons.{0} Real (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) b (Matrix.vecCons.{0} Real (OfNat.ofNat.{0} Nat 0 (instOfNatNat 0)) c (Matrix.vecEmpty.{0} Real)))))

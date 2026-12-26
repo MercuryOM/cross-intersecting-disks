@@ -1,0 +1,318 @@
+file	line	kind	code	box (A D [1024u 1024w])	declarations	source lines
+direct.txt	1	direct	E	4142 4456 5176 5577	G.Poly.resultD0_0	Batch0.lean#L4
+direct.txt	2	direct	E	4142 4456 5577 5979	G.Poly.resultD0_1	Batch0.lean#L5
+direct.txt	3	direct	E	4456 4613 5176 5577	G.Poly.resultD0_5	Batch0.lean#L9
+direct.txt	4	direct	E	4613 4691 5176 5376	G.Poly.resultD0_6	Batch0.lean#L10
+direct.txt	5	direct	E	4691 4730 5176 5276	G.Poly.resultD0_7	Batch0.lean#L11
+direct.txt	6	direct	E	4730 4770 5176 5276	G.Poly.resultD0_8	Batch1.lean#L4
+direct.txt	7	direct	E	4691 4770 5276 5376	G.Poly.resultD0_9	Batch1.lean#L5
+direct.txt	8	direct	E	4613 4770 5376 5577	G.Poly.resultD0_10	Batch1.lean#L6
+direct.txt	9	direct	E	4456 4770 5577 5979	G.Poly.resultD0_11	Batch1.lean#L7
+direct.txt	10	direct	E	4142 4456 5979 6783	G.Poly.resultD0_2	Batch0.lean#L6
+direct.txt	11	direct	E	4456 4770 5979 6783	G.Poly.resultD0_12	Batch1.lean#L8
+direct.txt	12	direct	E	4142 4456 6783 7587	G.Poly.resultD0_3	Batch0.lean#L7
+direct.txt	13	direct	E	4456 4770 6783 7587	G.Poly.resultD0_13	Batch1.lean#L9
+direct.txt	14	direct	E	4142 4456 7587 8391	G.Poly.resultD0_4	Batch0.lean#L8
+direct.txt	15	direct	E	4456 4770 7587 8391	G.Poly.resultD0_14	Batch1.lean#L10
+direct.txt	16	direct	T	5950 6511 2480 3420	G.Poly.resultD1_0	Batch2.lean#L4
+direct.txt	17	direct	T	5950 6230 3420 4360	G.Poly.resultD1_1	Batch2.lean#L5
+direct.txt	18	direct	T	6230 6511 3420 4360	G.Poly.resultD1_2	Batch2.lean#L6
+direct.txt	19	direct	T	6511 7072 2480 4360	G.Poly.resultD1_3	Batch2.lean#L7
+direct.txt	20	direct	T	5950 6230 4360 4830	G.Poly.resultD1_4	Batch2.lean#L8
+direct.txt	21	direct	T	5950 6090 4830 5065	G.Poly.resultD1_5	Batch2.lean#L9
+direct.txt	22	direct	T	5950 6090 5065 5300	G.Poly.resultD1_6	Batch2.lean#L10
+direct.txt	23	direct	T	6090 6230 4830 5300	G.Poly.resultD1_7	Batch2.lean#L11
+direct.txt	24	direct	T	6230 6511 4360 5300	G.Poly.resultD1_13	Batch3.lean#L9
+direct.txt	25	direct	T	5950 6020 5300 5535	G.Poly.resultD1_8	Batch3.lean#L4
+direct.txt	26	direct	T	6020 6090 5300 5535	G.Poly.resultD1_9	Batch3.lean#L5
+direct.txt	27	direct	T	5950 6090 5535 5770	G.Poly.resultD1_10	Batch3.lean#L6
+direct.txt	28	direct	T	6090 6230 5300 5770	G.Poly.resultD1_11	Batch3.lean#L7
+direct.txt	29	direct	T	5950 6230 5770 6240	G.Poly.resultD1_12	Batch3.lean#L8
+direct.txt	30	direct	T	6230 6511 5300 6240	G.Poly.resultD1_14	Batch3.lean#L10
+direct.txt	31	direct	T	6511 7072 4360 6240	G.Poly.resultD1_15	Batch3.lean#L11
+direct.txt	32	direct	T	5950 6090 6240 6475	G.Poly.resultD1_16	Batch4.lean#L4
+direct.txt	33	direct	E	5950 6020 6475 6710	G.Poly.resultD1_17	Batch4.lean#L5
+direct.txt	34	direct	E	6020 6090 6475 6710	G.Poly.resultD1_18	Batch4.lean#L6
+direct.txt	35	direct	T	6090 6230 6240 6710	G.Poly.resultD1_19	Batch4.lean#L7
+direct.txt	36	direct	E	5950 6230 6710 7180	G.Poly.resultD1_20	Batch4.lean#L8
+direct.txt	37	direct	T	6230 6511 6240 7180	G.Poly.resultD1_21	Batch4.lean#L9
+direct.txt	38	direct	E	5950 6511 7180 8120	G.Poly.resultD1_22	Batch4.lean#L10
+direct.txt	39	direct	T	6511 7072 6240 8120	G.Poly.resultD1_23	Batch4.lean#L11
+direct.txt	40	direct	E	5950 7072 8120 10000	G.Poly.resultD1_24	Batch5.lean#L4
+direct.txt	41	direct	E	4770 4875 5435 5720	G.Poly.resultD2_0	Batch6.lean#L4
+direct.txt	42	direct	E	4875 4927 5435 5577	G.Poly.resultD2_1	Batch6.lean#L5
+direct.txt	43	direct	E	4927 4980 5435 5577	G.Poly.resultD2_2	Batch6.lean#L6
+direct.txt	44	direct	E	4875 4980 5577 5720	G.Poly.resultD2_3	Batch6.lean#L7
+direct.txt	45	direct	E	4770 4980 5720 6005	G.Poly.resultD2_4	Batch6.lean#L8
+direct.txt	46	direct	E	4770 4980 6005 6576	G.Poly.resultD2_5	Batch6.lean#L9
+direct.txt	47	direct	E	4770 4980 6576 7717	G.Poly.resultD2_6	Batch6.lean#L10
+direct.txt	48	direct	E	4770 4980 7717 10000	G.Poly.resultD2_7	Batch6.lean#L11
+direct.txt	49	direct	E	4980 5090 5663 6205	G.Poly.resultD3_0	Batch7.lean#L4
+direct.txt	50	direct	E	5090 5145 5663 5934	G.Poly.resultD3_1	Batch7.lean#L5
+direct.txt	51	direct	E	5145 5200 5663 5798	G.Poly.resultD3_2	Batch7.lean#L6
+direct.txt	52	direct	E	5145 5200 5798 5934	G.Poly.resultD3_3	Batch7.lean#L7
+direct.txt	53	direct	E	5090 5200 5934 6205	G.Poly.resultD3_4	Batch7.lean#L8
+direct.txt	54	direct	E	4980 5200 6205 6747	G.Poly.resultD3_5	Batch7.lean#L9
+direct.txt	55	direct	E	4980 5200 6747 7831	G.Poly.resultD3_6	Batch7.lean#L10
+direct.txt	56	direct	E	4980 5200 7831 10000	G.Poly.resultD3_7	Batch7.lean#L11
+direct.txt	57	direct	E	5200 5310 5892 6405	G.Poly.resultD4_0	Batch8.lean#L4
+direct.txt	58	direct	E	5310 5365 5892 6148	G.Poly.resultD4_1	Batch8.lean#L5
+direct.txt	59	direct	E	5365 5392 5892 6020	G.Poly.resultD4_2	Batch8.lean#L6
+direct.txt	60	direct	E	5392 5420 5892 6020	G.Poly.resultD4_3	Batch8.lean#L7
+direct.txt	61	direct	E	5365 5420 6020 6148	G.Poly.resultD4_4	Batch8.lean#L8
+direct.txt	62	direct	E	5310 5420 6148 6405	G.Poly.resultD4_5	Batch8.lean#L9
+direct.txt	63	direct	E	5200 5420 6405 6919	G.Poly.resultD4_6	Batch8.lean#L10
+direct.txt	64	direct	E	5200 5420 6919 7946	G.Poly.resultD4_7	Batch8.lean#L11
+direct.txt	65	direct	E	5200 5420 7946 10000	G.Poly.resultD4_8	Batch9.lean#L4
+direct.txt	66	direct	E	5420 5540 6142 6624	G.Poly.resultD5_0	Batch10.lean#L4
+direct.txt	67	direct	E	5540 5600 6142 6383	G.Poly.resultD5_1	Batch10.lean#L5
+direct.txt	68	direct	E	5600 5660 6142 6383	G.Poly.resultD5_2	Batch10.lean#L6
+direct.txt	69	direct	E	5540 5660 6383 6624	G.Poly.resultD5_3	Batch10.lean#L7
+direct.txt	70	direct	E	5420 5660 6624 7106	G.Poly.resultD5_4	Batch10.lean#L8
+direct.txt	71	direct	E	5420 5660 7106 8071	G.Poly.resultD5_5	Batch10.lean#L9
+direct.txt	72	direct	E	5420 5660 8071 10000	G.Poly.resultD5_6	Batch10.lean#L10
+direct.txt	73	direct	E	5660 5820 6309 7231	G.Poly.resultD6_0	Batch11.lean#L4
+direct.txt	74	direct	E	5660 5820 7231 8154	G.Poly.resultD6_1	Batch11.lean#L5
+direct.txt	75	direct	E	5660 5820 8154 10000	G.Poly.resultD6_2	Batch11.lean#L6
+direct.txt	76	direct	E	5820 5950 6445 8222	G.Poly.resultD7_0	Batch0.lean#L12
+direct.txt	77	direct	E	5820 5950 8222 10000	G.Poly.resultD7_1	Batch0.lean#L13
+faces.txt	1	face	0a4460460	4770 4822 5176 5435 0 128 0 256	G.Poly.resultF0_0	Batch1.lean#L11
+faces.txt	2	face	0a4460461	4822 4875 5176 5435 0 128 0 256	G.Poly.resultF0_1	Batch1.lean#L12
+faces.txt	3	face	0a4460470	4770 4822 5176 5435 0 128 256 512	G.Poly.resultF0_2	Batch1.lean#L13
+faces.txt	4	face	0a4460471	4822 4875 5176 5435 0 128 256 512	G.Poly.resultF0_3	Batch1.lean#L14
+faces.txt	5	face	0a44605	4770 4875 5176 5435 128 256 0 512	G.Poly.resultF0_4	Batch1.lean#L15
+faces.txt	6	face	0a44614	4875 4980 5176 5435 0 128 0 512	G.Poly.resultF0_5	Batch1.lean#L16
+faces.txt	7	face	0a44615	4875 4980 5176 5435 128 256 0 512	G.Poly.resultF0_6	Batch1.lean#L17
+faces.txt	8	face	0a447	4770 4980 5176 5435 0 256 512 1024	G.Poly.resultF0_7	Batch1.lean#L18
+faces.txt	9	excluded	0a456	4770 4980 5176 5435 256 512 0 512	G.sh0,G.sh1,G.sh2,G.sh3	Tables.lean#L4,Tables.lean#L5,Tables.lean#L6,Tables.lean#L7
+faces.txt	10	face	0a4570	4770 4875 5176 5435 256 512 512 1024	G.Poly.resultF0_8	Batch2.lean#L12
+faces.txt	11	face	0a4571	4875 4980 5176 5435 256 512 512 1024	G.Poly.resultF0_9	Batch2.lean#L13
+faces.txt	12	face	0a54046	4770 4875 5176 5435 512 640 0 512	G.Poly.resultF0_10	Batch2.lean#L14
+faces.txt	13	face	0a54047	4770 4875 5176 5435 512 640 512 1024	G.Poly.resultF0_11	Batch2.lean#L15
+faces.txt	14	face	0a5405	4770 4875 5176 5435 640 768 0 1024	G.Poly.resultF0_12	Batch2.lean#L16
+faces.txt	15	face	0a5414	4875 4980 5176 5435 512 640 0 1024	G.Poly.resultF0_13	Batch2.lean#L17
+faces.txt	16	face	0a5415	4875 4980 5176 5435 640 768 0 1024	G.Poly.resultF0_14	Batch2.lean#L18
+faces.txt	17	face	0a55	4770 4980 5176 5435 768 1024 0 1024	G.Poly.resultF0_15	Batch2.lean#L19
+faces.txt	18	face	0b44	4770 4980 5176 5435 0 256 0 1024	G.Poly.resultF0_16	Batch3.lean#L12
+faces.txt	19	face	0b45	4770 4980 5176 5435 256 512 0 1024	G.Poly.resultF0_17	Batch3.lean#L13
+faces.txt	20	excluded	0b546	4770 4980 5176 5435 512 768 0 512	G.sh4,G.sh5,G.sh6,G.sh7	Tables.lean#L8,Tables.lean#L9,Tables.lean#L10,Tables.lean#L11
+faces.txt	21	face	0b54704	4770 4875 5176 5435 512 640 512 1024	G.Poly.resultF0_18	Batch3.lean#L14
+faces.txt	22	face	0b54705	4770 4875 5176 5435 640 768 512 1024	G.Poly.resultF0_19	Batch3.lean#L15
+faces.txt	23	face	0b54714	4875 4980 5176 5435 512 640 512 1024	G.Poly.resultF0_20	Batch3.lean#L16
+faces.txt	24	face	0b54715	4875 4980 5176 5435 640 768 512 1024	G.Poly.resultF0_21	Batch3.lean#L17
+faces.txt	25	excluded	0b556046	4770 4875 5176 5435 768 896 0 256	G.sh6,G.sh8,G.sh9,G.sh10	Tables.lean#L10,Tables.lean#L12,Tables.lean#L13,Tables.lean#L14
+faces.txt	26	face	0b556047	4770 4875 5176 5435 768 896 256 512	G.Poly.resultF0_22	Batch3.lean#L18
+faces.txt	27	face	0b556056	4770 4875 5176 5435 896 1024 0 256	G.Poly.resultF0_23	Batch3.lean#L19
+faces.txt	28	face	0b556057	4770 4875 5176 5435 896 1024 256 512	G.Poly.resultF0_24	Batch4.lean#L12
+faces.txt	29	face	0b55614	4875 4980 5176 5435 768 896 0 512	G.Poly.resultF0_25	Batch4.lean#L13
+faces.txt	30	face	0b55615	4875 4980 5176 5435 896 1024 0 512	G.Poly.resultF0_26	Batch4.lean#L14
+faces.txt	31	face	0b557	4770 4980 5176 5435 768 1024 512 1024	G.Poly.resultF0_27	Batch4.lean#L15
+faces.txt	32	face	1a44604	4980 5090 5100 5663 0 128 0 512	G.Poly.resultF1_0	Batch5.lean#L5
+faces.txt	33	face	1a44605	4980 5090 5100 5663 128 256 0 512	G.Poly.resultF1_1	Batch5.lean#L6
+faces.txt	34	face	1a44614	5090 5200 5100 5663 0 128 0 512	G.Poly.resultF1_2	Batch5.lean#L7
+faces.txt	35	excluded	1a44615	5090 5200 5100 5663 128 256 0 512	G.sh11,G.sh12,G.sh13,G.sh14	Tables.lean#L15,Tables.lean#L16,Tables.lean#L17,Tables.lean#L18
+faces.txt	36	face	1a447	4980 5200 5100 5663 0 256 512 1024	G.Poly.resultF1_3	Batch5.lean#L8
+faces.txt	37	excluded	1a456	4980 5200 5100 5663 256 512 0 512	G.sh15,G.sh16,G.sh17,G.sh18	Tables.lean#L19,Tables.lean#L20,Tables.lean#L21,Tables.lean#L22
+faces.txt	38	face	1a457	4980 5200 5100 5663 256 512 512 1024	G.Poly.resultF1_4	Batch5.lean#L9
+faces.txt	39	face	1a54046	4980 5090 5100 5663 512 640 0 512	G.Poly.resultF1_5	Batch5.lean#L10
+faces.txt	40	face	1a54047	4980 5090 5100 5663 512 640 512 1024	G.Poly.resultF1_6	Batch5.lean#L11
+faces.txt	41	face	1a5405	4980 5090 5100 5663 640 768 0 1024	G.Poly.resultF1_7	Batch5.lean#L12
+faces.txt	42	excluded	1a54146	5090 5200 5100 5663 512 640 0 512	G.sh19,G.sh20,G.sh21,G.sh22	Tables.lean#L23,Tables.lean#L24,Tables.lean#L25,Tables.lean#L26
+faces.txt	43	face	1a54147	5090 5200 5100 5663 512 640 512 1024	G.Poly.resultF1_8	Batch6.lean#L12
+faces.txt	44	face	1a5415	5090 5200 5100 5663 640 768 0 1024	G.Poly.resultF1_9	Batch6.lean#L13
+faces.txt	45	face	1a55	4980 5200 5100 5663 768 1024 0 1024	G.Poly.resultF1_10	Batch6.lean#L14
+faces.txt	46	face	1b4	4980 5200 5100 5663 0 512 0 1024	G.Poly.resultF1_11	Batch6.lean#L15
+faces.txt	47	excluded	1b546	4980 5200 5100 5663 512 768 0 512	G.sh23,G.sh24,G.sh25,G.sh26	Tables.lean#L27,Tables.lean#L28,Tables.lean#L29,Tables.lean#L30
+faces.txt	48	face	1b54704	4980 5090 5100 5663 512 640 512 1024	G.Poly.resultF1_12	Batch6.lean#L16
+faces.txt	49	face	1b54705	4980 5090 5100 5663 640 768 512 1024	G.Poly.resultF1_13	Batch6.lean#L17
+faces.txt	50	face	1b54714	5090 5200 5100 5663 512 640 512 1024	G.Poly.resultF1_14	Batch6.lean#L18
+faces.txt	51	face	1b54715	5090 5200 5100 5663 640 768 512 1024	G.Poly.resultF1_15	Batch6.lean#L19
+faces.txt	52	face	1b556	4980 5200 5100 5663 768 1024 0 512	G.Poly.resultF1_16	Batch7.lean#L12
+faces.txt	53	face	1b557	4980 5200 5100 5663 768 1024 512 1024	G.Poly.resultF1_17	Batch7.lean#L13
+faces.txt	54	face	2a4462	5200 5420 4715 5303 0 256 0 512	G.Poly.resultF2_0	Batch8.lean#L12
+faces.txt	55	face	2a4463046	5200 5310 5303 5892 0 128 0 256	G.Poly.resultF2_1	Batch8.lean#L13
+faces.txt	56	face	2a4463047	5200 5310 5303 5892 0 128 256 512	G.Poly.resultF2_2	Batch8.lean#L14
+faces.txt	57	excluded	2a446305	5200 5310 5303 5892 128 256 0 512	G.sh27,G.sh28,G.sh29,G.sh30	Tables.lean#L31,Tables.lean#L32,Tables.lean#L33,Tables.lean#L34
+faces.txt	58	excluded	2a4463146	5310 5420 5303 5892 0 128 0 256	G.sh31,G.sh32,G.sh33,G.sh34	Tables.lean#L35,Tables.lean#L36,Tables.lean#L37,Tables.lean#L38
+faces.txt	59	face	2a4463147	5310 5420 5303 5892 0 128 256 512	G.Poly.resultF2_3	Batch8.lean#L15
+faces.txt	60	excluded	2a446315	5310 5420 5303 5892 128 256 0 512	G.sh33,G.sh35,G.sh36,G.sh37	Tables.lean#L37,Tables.lean#L39,Tables.lean#L40,Tables.lean#L41
+faces.txt	61	face	2a447	5200 5420 4715 5892 0 256 512 1024	G.Poly.resultF2_4	Batch8.lean#L16
+faces.txt	62	excluded	2a4526	5200 5420 4715 5303 256 512 0 512	G.sh29,G.sh30,G.sh38,G.sh39	Tables.lean#L33,Tables.lean#L34,Tables.lean#L42,Tables.lean#L43
+faces.txt	63	face	2a4527	5200 5420 4715 5303 256 512 512 1024	G.Poly.resultF2_5	Batch8.lean#L17
+faces.txt	64	excluded	2a4536	5200 5420 5303 5892 256 512 0 512	G.sh29,G.sh30,G.sh38,G.sh39	Tables.lean#L33,Tables.lean#L34,Tables.lean#L42,Tables.lean#L43
+faces.txt	65	face	2a45370	5200 5310 5303 5892 256 512 512 1024	G.Poly.resultF2_6	Batch8.lean#L18
+faces.txt	66	face	2a45371	5310 5420 5303 5892 256 512 512 1024	G.Poly.resultF2_7	Batch8.lean#L19
+faces.txt	67	face	2a54204	5200 5310 4715 5303 512 640 0 1024	G.Poly.resultF2_8	Batch9.lean#L5
+faces.txt	68	face	2a54205	5200 5310 4715 5303 640 768 0 1024	G.Poly.resultF2_9	Batch9.lean#L6
+faces.txt	69	face	2a54214	5310 5420 4715 5303 512 640 0 1024	G.Poly.resultF2_10	Batch9.lean#L7
+faces.txt	70	face	2a54215	5310 5420 4715 5303 640 768 0 1024	G.Poly.resultF2_11	Batch9.lean#L8
+faces.txt	71	excluded	2a543046	5200 5310 5303 5892 512 640 0 512	G.sh38,G.sh39,G.sh40,G.sh41	Tables.lean#L42,Tables.lean#L43,Tables.lean#L44,Tables.lean#L45
+faces.txt	72	face	2a543047	5200 5310 5303 5892 512 640 512 1024	G.Poly.resultF2_12	Batch9.lean#L9
+faces.txt	73	face	2a54305	5200 5310 5303 5892 640 768 0 1024	G.Poly.resultF2_13	Batch9.lean#L10
+faces.txt	74	excluded	2a543146	5310 5420 5303 5892 512 640 0 512	G.sh42,G.sh43,G.sh44,G.sh45	Tables.lean#L46,Tables.lean#L47,Tables.lean#L48,Tables.lean#L49
+faces.txt	75	face	2a543147	5310 5420 5303 5892 512 640 512 1024	G.Poly.resultF2_14	Batch9.lean#L11
+faces.txt	76	face	2a54315	5310 5420 5303 5892 640 768 0 1024	G.Poly.resultF2_15	Batch9.lean#L12
+faces.txt	77	face	2a55	5200 5420 4715 5892 768 1024 0 1024	G.Poly.resultF2_16	Batch10.lean#L11
+faces.txt	78	face	2b44	5200 5420 4715 5892 0 256 0 1024	G.Poly.resultF2_17	Batch10.lean#L12
+faces.txt	79	face	2b45204	5200 5310 4715 5303 256 384 0 1024	G.Poly.resultF2_18	Batch10.lean#L13
+faces.txt	80	face	2b45205	5200 5310 4715 5303 384 512 0 1024	G.Poly.resultF2_19	Batch10.lean#L14
+faces.txt	81	face	2b4521	5310 5420 4715 5303 256 512 0 1024	G.Poly.resultF2_20	Batch10.lean#L15
+faces.txt	82	face	2b453	5200 5420 5303 5892 256 512 0 1024	G.Poly.resultF2_21	Batch10.lean#L16
+faces.txt	83	excluded	2b5426	5200 5420 4715 5303 512 768 0 512	G.sh46,G.sh47,G.sh48,G.sh49	Tables.lean#L50,Tables.lean#L51,Tables.lean#L52,Tables.lean#L53
+faces.txt	84	face	2b54270	5200 5310 4715 5303 512 768 512 1024	G.Poly.resultF2_22	Batch10.lean#L17
+faces.txt	85	face	2b54271	5310 5420 4715 5303 512 768 512 1024	G.Poly.resultF2_23	Batch10.lean#L18
+faces.txt	86	excluded	2b5436	5200 5420 5303 5892 512 768 0 512	G.sh46,G.sh47,G.sh48,G.sh49	Tables.lean#L50,Tables.lean#L51,Tables.lean#L52,Tables.lean#L53
+faces.txt	87	face	2b543704	5200 5310 5303 5892 512 640 512 1024	G.Poly.resultF2_24	Batch11.lean#L7
+faces.txt	88	face	2b543705	5200 5310 5303 5892 640 768 512 1024	G.Poly.resultF2_25	Batch11.lean#L8
+faces.txt	89	face	2b543714	5310 5420 5303 5892 512 640 512 1024	G.Poly.resultF2_26	Batch11.lean#L9
+faces.txt	90	face	2b543715	5310 5420 5303 5892 640 768 512 1024	G.Poly.resultF2_27	Batch11.lean#L10
+faces.txt	91	face	2b556	5200 5420 4715 5892 768 1024 0 512	G.Poly.resultF2_28	Batch11.lean#L11
+faces.txt	92	face	2b5572	5200 5420 4715 5303 768 1024 512 1024	G.Poly.resultF2_29	Batch11.lean#L12
+faces.txt	93	face	2b5573	5200 5420 5303 5892 768 1024 512 1024	G.Poly.resultF2_30	Batch11.lean#L13
+faces.txt	94	face	3a42460	5420 5540 4315 5228 0 256 0 512	G.Poly.resultF3_0	Batch0.lean#L14
+faces.txt	95	face	3a42461	5540 5660 4315 5228 0 256 0 512	G.Poly.resultF3_1	Batch0.lean#L15
+faces.txt	96	face	3a4247	5420 5660 4315 5228 0 256 512 1024	G.Poly.resultF3_2	Batch0.lean#L16
+faces.txt	97	excluded	3a42506	5420 5540 4315 5228 256 512 0 512	G.sh50,G.sh51,G.sh52,G.sh53	Tables.lean#L54,Tables.lean#L55,Tables.lean#L56,Tables.lean#L57
+faces.txt	98	face	3a42507	5420 5540 4315 5228 256 512 512 1024	G.Poly.resultF3_3	Batch0.lean#L17
+faces.txt	99	excluded	3a42516	5540 5660 4315 5228 256 512 0 512	G.sh54,G.sh55,G.sh56,G.sh57	Tables.lean#L58,Tables.lean#L59,Tables.lean#L60,Tables.lean#L61
+faces.txt	100	face	3a42517	5540 5660 4315 5228 256 512 512 1024	G.Poly.resultF3_4	Batch0.lean#L18
+faces.txt	101	excluded	3a43460246	5420 5540 5228 5685 0 128 0 256	G.sh58,G.sh59,G.sh60,G.sh61	Tables.lean#L62,Tables.lean#L63,Tables.lean#L64,Tables.lean#L65
+faces.txt	102	face	3a43460247	5420 5540 5228 5685 0 128 256 512	G.Poly.resultF3_5	Batch0.lean#L19
+faces.txt	103	excluded	3a4346025	5420 5540 5228 5685 128 256 0 512	G.sh60,G.sh62,G.sh50,G.sh51	Tables.lean#L64,Tables.lean#L66,Tables.lean#L54,Tables.lean#L55
+faces.txt	104	excluded	3a43460346	5420 5540 5685 6142 0 128 0 256	G.sh58,G.sh59,G.sh60,G.sh61	Tables.lean#L62,Tables.lean#L63,Tables.lean#L64,Tables.lean#L65
+faces.txt	105	face	3a43460347	5420 5540 5685 6142 0 128 256 512	G.Poly.resultF3_6	Batch0.lean#L20
+faces.txt	106	excluded	3a4346035	5420 5540 5685 6142 128 256 0 512	G.sh60,G.sh62,G.sh50,G.sh51	Tables.lean#L64,Tables.lean#L66,Tables.lean#L54,Tables.lean#L55
+faces.txt	107	excluded	3a43461246	5540 5660 5228 5685 0 128 0 256	G.sh63,G.sh64,G.sh65,G.sh66	Tables.lean#L67,Tables.lean#L68,Tables.lean#L69,Tables.lean#L70
+faces.txt	108	face	3a43461247	5540 5660 5228 5685 0 128 256 512	G.Poly.resultF3_7	Batch0.lean#L21
+faces.txt	109	excluded	3a4346125	5540 5660 5228 5685 128 256 0 512	G.sh65,G.sh67,G.sh54,G.sh55	Tables.lean#L69,Tables.lean#L71,Tables.lean#L58,Tables.lean#L59
+faces.txt	110	excluded	3a43461346	5540 5660 5685 6142 0 128 0 256	G.sh63,G.sh64,G.sh65,G.sh66	Tables.lean#L67,Tables.lean#L68,Tables.lean#L69,Tables.lean#L70
+faces.txt	111	face	3a43461347	5540 5660 5685 6142 0 128 256 512	G.Poly.resultF3_8	Batch1.lean#L19
+faces.txt	112	excluded	3a4346135	5540 5660 5685 6142 128 256 0 512	G.sh65,G.sh67,G.sh54,G.sh55	Tables.lean#L69,Tables.lean#L71,Tables.lean#L58,Tables.lean#L59
+faces.txt	113	face	3a4347	5420 5660 5228 6142 0 256 512 1024	G.Poly.resultF3_9	Batch1.lean#L20
+faces.txt	114	excluded	3a43506	5420 5540 5228 6142 256 512 0 512	G.sh50,G.sh51,G.sh52,G.sh53	Tables.lean#L54,Tables.lean#L55,Tables.lean#L56,Tables.lean#L57
+faces.txt	115	face	3a43507	5420 5540 5228 6142 256 512 512 1024	G.Poly.resultF3_10	Batch1.lean#L21
+faces.txt	116	excluded	3a43516	5540 5660 5228 6142 256 512 0 512	G.sh54,G.sh55,G.sh56,G.sh57	Tables.lean#L58,Tables.lean#L59,Tables.lean#L60,Tables.lean#L61
+faces.txt	117	face	3a43517	5540 5660 5228 6142 256 512 512 1024	G.Poly.resultF3_11	Batch1.lean#L22
+faces.txt	118	face	3a52402	5420 5540 4315 4771 512 768 0 1024	G.Poly.resultF3_12	Batch1.lean#L23
+faces.txt	119	face	3a524034	5420 5540 4771 5228 512 640 0 1024	G.Poly.resultF3_13	Batch1.lean#L24
+faces.txt	120	face	3a524035	5420 5540 4771 5228 640 768 0 1024	G.Poly.resultF3_14	Batch1.lean#L25
+faces.txt	121	face	3a52412	5540 5660 4315 4771 512 768 0 1024	G.Poly.resultF3_15	Batch1.lean#L26
+faces.txt	122	face	3a52413	5540 5660 4771 5228 512 768 0 1024	G.Poly.resultF3_16	Batch2.lean#L20
+faces.txt	123	face	3a525	5420 5660 4315 5228 768 1024 0 1024	G.Poly.resultF3_17	Batch2.lean#L21
+faces.txt	124	face	3a534024	5420 5540 5228 5685 512 640 0 1024	G.Poly.resultF3_18	Batch2.lean#L22
+faces.txt	125	face	3a534025	5420 5540 5228 5685 640 768 0 1024	G.Poly.resultF3_19	Batch2.lean#L23
+faces.txt	126	excluded	3a5340346	5420 5540 5685 6142 512 640 0 512	G.sh52,G.sh53,G.sh68,G.sh69	Tables.lean#L56,Tables.lean#L57,Tables.lean#L72,Tables.lean#L73
+faces.txt	127	face	3a5340347	5420 5540 5685 6142 512 640 512 1024	G.Poly.resultF3_20	Batch2.lean#L24
+faces.txt	128	face	3a534035	5420 5540 5685 6142 640 768 0 1024	G.Poly.resultF3_21	Batch2.lean#L25
+faces.txt	129	excluded	3a534124	5540 5660 5228 5685 512 640 0 1024	G.sh56,G.sh70,G.sh71,G.sh72	Tables.lean#L60,Tables.lean#L74,Tables.lean#L75,Tables.lean#L76
+faces.txt	130	face	3a534125	5540 5660 5228 5685 640 768 0 1024	G.Poly.resultF3_22	Batch2.lean#L26
+faces.txt	131	excluded	3a534134	5540 5660 5685 6142 512 640 0 1024	G.sh56,G.sh70,G.sh71,G.sh72	Tables.lean#L60,Tables.lean#L74,Tables.lean#L75,Tables.lean#L76
+faces.txt	132	face	3a534135	5540 5660 5685 6142 640 768 0 1024	G.Poly.resultF3_23	Batch2.lean#L27
+faces.txt	133	face	3a535	5420 5660 5228 6142 768 1024 0 1024	G.Poly.resultF3_24	Batch3.lean#L20
+faces.txt	134	face	3b42	5420 5660 4315 5228 0 512 0 1024	G.Poly.resultF3_25	Batch3.lean#L21
+faces.txt	135	face	3b434	5420 5660 5228 6142 0 256 0 1024	G.Poly.resultF3_26	Batch3.lean#L22
+faces.txt	136	face	3b4350	5420 5540 5228 6142 256 512 0 1024	G.Poly.resultF3_27	Batch3.lean#L23
+faces.txt	137	face	3b4351	5540 5660 5228 6142 256 512 0 1024	G.Poly.resultF3_28	Batch3.lean#L24
+faces.txt	138	excluded	3b52406	5420 5540 4315 5228 512 768 0 512	G.sh73,G.sh74,G.sh75,G.sh76	Tables.lean#L77,Tables.lean#L78,Tables.lean#L79,Tables.lean#L80
+faces.txt	139	face	3b52407	5420 5540 4315 5228 512 768 512 1024	G.Poly.resultF3_29	Batch3.lean#L25
+faces.txt	140	excluded	3b52416	5540 5660 4315 5228 512 768 0 512	G.sh77,G.sh78,G.sh79,G.sh80	Tables.lean#L81,Tables.lean#L82,Tables.lean#L83,Tables.lean#L84
+faces.txt	141	face	3b52417	5540 5660 4315 5228 512 768 512 1024	G.Poly.resultF3_30	Batch3.lean#L26
+faces.txt	142	face	3b5256	5420 5660 4315 5228 768 1024 0 512	G.Poly.resultF3_31	Batch3.lean#L27
+faces.txt	143	face	3b5257024	5420 5540 4315 4771 768 896 512 1024	G.Poly.resultF3_32	Batch4.lean#L16
+faces.txt	144	face	3b5257025602	5420 5480 4315 4543 896 1024 512 768	G.Poly.resultF3_33	Batch4.lean#L17
+faces.txt	145	face	3b5257025603	5420 5480 4543 4771 896 1024 512 768	G.Poly.resultF3_34	Batch4.lean#L18
+faces.txt	146	face	3b5257025612	5480 5540 4315 4543 896 1024 512 768	G.Poly.resultF3_35	Batch4.lean#L19
+faces.txt	147	face	3b5257025613	5480 5540 4543 4771 896 1024 512 768	G.Poly.resultF3_36	Batch4.lean#L20
+faces.txt	148	face	3b52570257	5420 5540 4315 4771 896 1024 768 1024	G.Poly.resultF3_37	Batch4.lean#L21
+faces.txt	149	face	3b525703	5420 5540 4771 5228 768 1024 512 1024	G.Poly.resultF3_38	Batch4.lean#L22
+faces.txt	150	face	3b5257124	5540 5660 4315 4771 768 896 512 1024	G.Poly.resultF3_39	Batch4.lean#L23
+faces.txt	151	face	3b52571256	5540 5660 4315 4771 896 1024 512 768	G.Poly.resultF3_40	Batch5.lean#L13
+faces.txt	152	face	3b52571257	5540 5660 4315 4771 896 1024 768 1024	G.Poly.resultF3_41	Batch5.lean#L14
+faces.txt	153	face	3b525713	5540 5660 4771 5228 768 1024 512 1024	G.Poly.resultF3_42	Batch5.lean#L15
+faces.txt	154	excluded	3b53406	5420 5540 5228 6142 512 768 0 512	G.sh73,G.sh74,G.sh75,G.sh76	Tables.lean#L77,Tables.lean#L78,Tables.lean#L79,Tables.lean#L80
+faces.txt	155	face	3b534072	5420 5540 5228 5685 512 768 512 1024	G.Poly.resultF3_43	Batch5.lean#L16
+faces.txt	156	face	3b5340734	5420 5540 5685 6142 512 640 512 1024	G.Poly.resultF3_44	Batch5.lean#L17
+faces.txt	157	face	3b5340735	5420 5540 5685 6142 640 768 512 1024	G.Poly.resultF3_45	Batch5.lean#L18
+faces.txt	158	excluded	3b53416	5540 5660 5228 6142 512 768 0 512	G.sh77,G.sh78,G.sh79,G.sh80	Tables.lean#L81,Tables.lean#L82,Tables.lean#L83,Tables.lean#L84
+faces.txt	159	face	3b534172	5540 5660 5228 5685 512 768 512 1024	G.Poly.resultF3_46	Batch5.lean#L19
+faces.txt	160	face	3b534173	5540 5660 5685 6142 512 768 512 1024	G.Poly.resultF3_47	Batch5.lean#L20
+faces.txt	161	face	3b5356	5420 5660 5228 6142 768 1024 0 512	G.Poly.resultF3_48	Batch6.lean#L20
+faces.txt	162	face	3b5357	5420 5660 5228 6142 768 1024 512 1024	G.Poly.resultF3_49	Batch6.lean#L21
+faces.txt	163	face	4a4246	5660 5820 4070 5189 0 256 0 512	G.Poly.resultF4_0	Batch7.lean#L14
+faces.txt	164	face	4a4247	5660 5820 4070 5189 0 256 512 1024	G.Poly.resultF4_1	Batch7.lean#L15
+faces.txt	165	excluded	4a4256	5660 5820 4070 5189 256 512 0 512	G.sh81,G.sh82,G.sh83,G.sh84	Tables.lean#L85,Tables.lean#L86,Tables.lean#L87,Tables.lean#L88
+faces.txt	166	face	4a4257	5660 5820 4070 5189 256 512 512 1024	G.Poly.resultF4_2	Batch7.lean#L16
+faces.txt	167	excluded	4a43462046	5660 5740 5189 5749 0 128 0 256	G.sh85,G.sh86,G.sh87,G.sh88	Tables.lean#L89,Tables.lean#L90,Tables.lean#L91,Tables.lean#L92
+faces.txt	168	face	4a43462047	5660 5740 5189 5749 0 128 256 512	G.Poly.resultF4_3	Batch7.lean#L17
+faces.txt	169	excluded	4a4346205	5660 5740 5189 5749 128 256 0 512	G.sh87,G.sh89,G.sh81,G.sh82	Tables.lean#L91,Tables.lean#L93,Tables.lean#L85,Tables.lean#L86
+faces.txt	170	excluded	4a43462146	5740 5820 5189 5749 0 128 0 256	G.sh90,G.sh91,G.sh92,G.sh93	Tables.lean#L94,Tables.lean#L95,Tables.lean#L96,Tables.lean#L97
+faces.txt	171	face	4a43462147	5740 5820 5189 5749 0 128 256 512	G.Poly.resultF4_4	Batch7.lean#L18
+faces.txt	172	excluded	4a4346215	5740 5820 5189 5749 128 256 0 512	G.sh92,G.sh94,G.sh95,G.sh96	Tables.lean#L96,Tables.lean#L98,Tables.lean#L99,Tables.lean#L100
+faces.txt	173	excluded	4a43463046	5660 5740 5749 6309 0 128 0 256	G.sh85,G.sh86,G.sh87,G.sh88	Tables.lean#L89,Tables.lean#L90,Tables.lean#L91,Tables.lean#L92
+faces.txt	174	face	4a43463047	5660 5740 5749 6309 0 128 256 512	G.Poly.resultF4_5	Batch7.lean#L19
+faces.txt	175	excluded	4a4346305	5660 5740 5749 6309 128 256 0 512	G.sh87,G.sh89,G.sh81,G.sh82	Tables.lean#L91,Tables.lean#L93,Tables.lean#L85,Tables.lean#L86
+faces.txt	176	excluded	4a43463146	5740 5820 5749 6309 0 128 0 256	G.sh90,G.sh91,G.sh92,G.sh93	Tables.lean#L94,Tables.lean#L95,Tables.lean#L96,Tables.lean#L97
+faces.txt	177	face	4a43463147	5740 5820 5749 6309 0 128 256 512	G.Poly.resultF4_6	Batch7.lean#L20
+faces.txt	178	excluded	4a4346315	5740 5820 5749 6309 128 256 0 512	G.sh92,G.sh94,G.sh95,G.sh96	Tables.lean#L96,Tables.lean#L98,Tables.lean#L99,Tables.lean#L100
+faces.txt	179	face	4a4347	5660 5820 5189 6309 0 256 512 1024	G.Poly.resultF4_7	Batch7.lean#L21
+faces.txt	180	excluded	4a4356	5660 5820 5189 6309 256 512 0 512	G.sh81,G.sh82,G.sh83,G.sh84	Tables.lean#L85,Tables.lean#L86,Tables.lean#L87,Tables.lean#L88
+faces.txt	181	face	4a4357	5660 5820 5189 6309 256 512 512 1024	G.Poly.resultF4_8	Batch8.lean#L20
+faces.txt	182	face	4a5242	5660 5820 4070 4629 512 768 0 1024	G.Poly.resultF4_9	Batch8.lean#L21
+faces.txt	183	face	4a5243	5660 5820 4629 5189 512 768 0 1024	G.Poly.resultF4_10	Batch8.lean#L22
+faces.txt	184	face	4a525	5660 5820 4070 5189 768 1024 0 1024	G.Poly.resultF4_11	Batch8.lean#L23
+faces.txt	185	face	4a53420	5660 5740 5189 5749 512 768 0 1024	G.Poly.resultF4_12	Batch8.lean#L24
+faces.txt	186	face	4a53421	5740 5820 5189 5749 512 768 0 1024	G.Poly.resultF4_13	Batch8.lean#L25
+faces.txt	187	face	4a5343	5660 5820 5749 6309 512 768 0 1024	G.Poly.resultF4_14	Batch8.lean#L26
+faces.txt	188	face	4a535	5660 5820 5189 6309 768 1024 0 1024	G.Poly.resultF4_15	Batch8.lean#L27
+faces.txt	189	face	4b42	5660 5820 4070 5189 0 512 0 1024	G.Poly.resultF4_16	Batch9.lean#L13
+faces.txt	190	face	4b434	5660 5820 5189 6309 0 256 0 1024	G.Poly.resultF4_17	Batch9.lean#L14
+faces.txt	191	face	4b43520	5660 5740 5189 5749 256 512 0 1024	G.Poly.resultF4_18	Batch9.lean#L15
+faces.txt	192	face	4b435214	5740 5820 5189 5749 256 384 0 1024	G.Poly.resultF4_19	Batch9.lean#L16
+faces.txt	193	excluded	4b435215	5740 5820 5189 5749 384 512 0 1024	G.sh97,G.sh98,G.sh99,G.sh100	Tables.lean#L101,Tables.lean#L102,Tables.lean#L103,Tables.lean#L104
+faces.txt	194	face	4b4353	5660 5820 5749 6309 256 512 0 1024	G.Poly.resultF4_20	Batch9.lean#L17
+faces.txt	195	excluded	4b5246	5660 5820 4070 5189 512 768 0 512	G.sh101,G.sh102,G.sh103,G.sh104	Tables.lean#L105,Tables.lean#L106,Tables.lean#L107,Tables.lean#L108
+faces.txt	196	face	4b5247	5660 5820 4070 5189 512 768 512 1024	G.Poly.resultF4_21	Batch9.lean#L18
+faces.txt	197	face	4b5256	5660 5820 4070 5189 768 1024 0 512	G.Poly.resultF4_22	Batch9.lean#L19
+faces.txt	198	face	4b52572	5660 5820 4070 4629 768 1024 512 1024	G.Poly.resultF4_23	Batch9.lean#L20
+faces.txt	199	face	4b52573	5660 5820 4629 5189 768 1024 512 1024	G.Poly.resultF4_24	Batch10.lean#L19
+faces.txt	200	excluded	4b5346	5660 5820 5189 6309 512 768 0 512	G.sh101,G.sh102,G.sh103,G.sh104	Tables.lean#L105,Tables.lean#L106,Tables.lean#L107,Tables.lean#L108
+faces.txt	201	face	4b5347	5660 5820 5189 6309 512 768 512 1024	G.Poly.resultF4_25	Batch10.lean#L20
+faces.txt	202	face	4b5356	5660 5820 5189 6309 768 1024 0 512	G.Poly.resultF4_26	Batch10.lean#L21
+faces.txt	203	face	4b5357	5660 5820 5189 6309 768 1024 512 1024	G.Poly.resultF4_27	Batch10.lean#L22
+faces.txt	204	face	5a4246	5820 5950 3880 5162 0 256 0 512	G.Poly.resultF5_0	Batch11.lean#L14
+faces.txt	205	face	5a4247	5820 5950 3880 5162 0 256 512 1024	G.Poly.resultF5_1	Batch11.lean#L15
+faces.txt	206	face	5a4252	5820 5950 3880 4521 256 512 0 1024	G.Poly.resultF5_2	Batch11.lean#L16
+faces.txt	207	excluded	5a42536	5820 5950 4521 5162 256 512 0 512	G.sh105,G.sh106,G.sh107,G.sh108	Tables.lean#L109,Tables.lean#L110,Tables.lean#L111,Tables.lean#L112
+faces.txt	208	face	5a42537	5820 5950 4521 5162 256 512 512 1024	G.Poly.resultF5_3	Batch11.lean#L17
+faces.txt	209	excluded	5a4346246	5820 5950 5162 5803 0 128 0 256	G.sh109,G.sh110,G.sh111,G.sh112	Tables.lean#L113,Tables.lean#L114,Tables.lean#L115,Tables.lean#L116
+faces.txt	210	face	5a4346247	5820 5950 5162 5803 0 128 256 512	G.Poly.resultF5_4	Batch11.lean#L18
+faces.txt	211	excluded	5a434625	5820 5950 5162 5803 128 256 0 512	G.sh111,G.sh113,G.sh105,G.sh106	Tables.lean#L115,Tables.lean#L117,Tables.lean#L109,Tables.lean#L110
+faces.txt	212	excluded	5a4346346	5820 5950 5803 6445 0 128 0 256	G.sh109,G.sh110,G.sh111,G.sh112	Tables.lean#L113,Tables.lean#L114,Tables.lean#L115,Tables.lean#L116
+faces.txt	213	face	5a4346347	5820 5950 5803 6445 0 128 256 512	G.Poly.resultF5_5	Batch11.lean#L19
+faces.txt	214	excluded	5a434635	5820 5950 5803 6445 128 256 0 512	G.sh111,G.sh113,G.sh105,G.sh106	Tables.lean#L115,Tables.lean#L117,Tables.lean#L109,Tables.lean#L110
+faces.txt	215	face	5a4347	5820 5950 5162 6445 0 256 512 1024	G.Poly.resultF5_6	Batch11.lean#L20
+faces.txt	216	excluded	5a43526	5820 5950 5162 5803 256 512 0 512	G.sh105,G.sh106,G.sh107,G.sh108	Tables.lean#L109,Tables.lean#L110,Tables.lean#L111,Tables.lean#L112
+faces.txt	217	face	5a43527	5820 5950 5162 5803 256 512 512 1024	G.Poly.resultF5_7	Batch11.lean#L21
+faces.txt	218	excluded	5a43536	5820 5950 5803 6445 256 512 0 512	G.sh105,G.sh106,G.sh107,G.sh108	Tables.lean#L109,Tables.lean#L110,Tables.lean#L111,Tables.lean#L112
+faces.txt	219	face	5a43537	5820 5950 5803 6445 256 512 512 1024	G.Poly.resultF5_8	Batch0.lean#L22
+faces.txt	220	face	5a524	5820 5950 3880 5162 512 768 0 1024	G.Poly.resultF5_9	Batch0.lean#L23
+faces.txt	221	face	5a525	5820 5950 3880 5162 768 1024 0 1024	G.Poly.resultF5_10	Batch0.lean#L24
+faces.txt	222	face	5a534	5820 5950 5162 6445 512 768 0 1024	G.Poly.resultF5_11	Batch0.lean#L25
+faces.txt	223	face	5a535	5820 5950 5162 6445 768 1024 0 1024	G.Poly.resultF5_12	Batch0.lean#L26
+faces.txt	224	face	5b42	5820 5950 3880 5162 0 512 0 1024	G.Poly.resultF5_13	Batch0.lean#L27
+faces.txt	225	face	5b434	5820 5950 5162 6445 0 256 0 1024	G.Poly.resultF5_14	Batch0.lean#L28
+faces.txt	226	face	5b43524	5820 5950 5162 5803 256 384 0 1024	G.Poly.resultF5_15	Batch0.lean#L29
+faces.txt	227	excluded	5b43525	5820 5950 5162 5803 384 512 0 1024	G.sh114,G.sh115,G.sh116,G.sh117	Tables.lean#L118,Tables.lean#L119,Tables.lean#L120,Tables.lean#L121
+faces.txt	228	face	5b4353	5820 5950 5803 6445 256 512 0 1024	G.Poly.resultF5_16	Batch1.lean#L27
+faces.txt	229	face	5b5242	5820 5950 3880 4521 512 768 0 1024	G.Poly.resultF5_17	Batch1.lean#L28
+faces.txt	230	excluded	5b52436	5820 5950 4521 5162 512 768 0 512	G.sh116,G.sh118,G.sh119,G.sh120	Tables.lean#L120,Tables.lean#L122,Tables.lean#L123,Tables.lean#L124
+faces.txt	231	face	5b52437	5820 5950 4521 5162 512 768 512 1024	G.Poly.resultF5_18	Batch1.lean#L29
+faces.txt	232	face	5b5256	5820 5950 3880 5162 768 1024 0 512	G.Poly.resultF5_19	Batch1.lean#L30
+faces.txt	233	face	5b52572	5820 5950 3880 4521 768 1024 512 1024	G.Poly.resultF5_20	Batch1.lean#L31
+faces.txt	234	face	5b52573	5820 5950 4521 5162 768 1024 512 1024	G.Poly.resultF5_21	Batch1.lean#L32
+faces.txt	235	excluded	5b53426	5820 5950 5162 5803 512 768 0 512	G.sh116,G.sh118,G.sh119,G.sh120	Tables.lean#L120,Tables.lean#L122,Tables.lean#L123,Tables.lean#L124
+faces.txt	236	face	5b53427	5820 5950 5162 5803 512 768 512 1024	G.Poly.resultF5_22	Batch1.lean#L33
+faces.txt	237	excluded	5b53436	5820 5950 5803 6445 512 768 0 512	G.sh116,G.sh118,G.sh119,G.sh120	Tables.lean#L120,Tables.lean#L122,Tables.lean#L123,Tables.lean#L124
+faces.txt	238	face	5b53437	5820 5950 5803 6445 512 768 512 1024	G.Poly.resultF5_23	Batch1.lean#L34
+faces.txt	239	face	5b5356	5820 5950 5162 6445 768 1024 0 512	G.Poly.resultF5_24	Batch2.lean#L28
+faces.txt	240	face	5b5357	5820 5950 5162 6445 768 1024 512 1024	G.Poly.resultF5_25	Batch2.lean#L29

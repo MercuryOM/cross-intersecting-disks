@@ -1,0 +1,30 @@
+Original export is a byte-for-byte prefix of full export
+original modules 5487 Counter({'mathlib': 3106, 'toolchain': 2037, 'aesop': 132, 'batteries': 77, 'project': 46, 'importGraph': 42, 'proofwidgets': 16, 'Qq': 14, 'plausible': 13, 'LeanSearchClient': 4}) compiled local declarations 1661 exported local 1494 all 32198 edges 647612 axioms ['Classical.choice', 'Quot.sound', 'propext']
+origins [('Metric.closedBall', ('def', 'Mathlib.Topology.MetricSpace.Pseudo.Defs')), ('EuclideanSpace', ('def', 'Mathlib.Analysis.InnerProductSpace.PiL2')), ('Real', ('ind', 'Mathlib.Basic.Real.Basic')), ('Finset.card', ('def', 'Mathlib.Data.Finset.Card')), ('Finite', ('ind', 'Mathlib.Basic.Finite.Defs')), ('Classical.choice', ('axiom', 'Init.Prelude')), ('Quot.sound', ('axiom', 'Init.Prelude')), ('propext', ('axiom', 'Init.Core'))]
+source theorems 542 outside export ['G.axis', 'G.pair']
+union 31562 outside union 636 Counter({'rec': 636})
+direct 77 faces 181
+G.Lower.sharp 19187 463 0 736
+G.colorful_disks 31086 1033 258 1203
+G.exactFour 31557 1479 258 1205
+G.upper 31084 1031 258 1202
+G.witness 19187 463 0 737
+G.witness_exact 31556 1478 258 1206
+reachable explicit non-leaf theorems audited 161
+full modules 5489 Counter({'mathlib': 3106, 'toolchain': 2037, 'aesop': 132, 'batteries': 77, 'project': 48, 'importGraph': 42, 'proofwidgets': 16, 'Qq': 14, 'plausible': 13, 'LeanSearchClient': 4}) compiled local declarations 1674 exported local 1507 all 32237 edges 648402 axioms ['Classical.choice', 'Quot.sound', 'propext']
+origins [('Metric.closedBall', ('def', 'Mathlib.Topology.MetricSpace.Pseudo.Defs')), ('EuclideanSpace', ('def', 'Mathlib.Analysis.InnerProductSpace.PiL2')), ('Real', ('ind', 'Mathlib.Basic.Real.Basic')), ('Finset.card', ('def', 'Mathlib.Data.Finset.Card')), ('Finite', ('ind', 'Mathlib.Basic.Finite.Defs')), ('Classical.choice', ('axiom', 'Init.Prelude')), ('Quot.sound', ('axiom', 'Init.Prelude')), ('propext', ('axiom', 'Init.Core'))]
+source theorems 547 outside export ['G.axis', 'G.pair']
+union 31601 outside union 636 Counter({'rec': 636})
+direct 77 faces 181
+G.Lower.sharp 19187 463 0 736
+G.colorful_disks 31086 1033 258 1203
+G.exactFour 31557 1479 258 1205
+G.upper 31084 1031 258 1202
+G.witness 19187 463 0 737
+G.witness_exact 31556 1478 258 1206
+AuditG.solution 31121 1042 258 1206
+AuditG.tight 19202 470 0 739
+AuditG.both 31598 1494 258 1209
+AuditG.exactSites 31118 1039 258 1206
+reachable explicit non-leaf theorems audited 166
+PASS unchanged subgraph 32198 extra in full 39

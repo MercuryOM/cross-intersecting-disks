@@ -1,0 +1,3 @@
+'G.verifiedTables' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G.exactFour' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+G.colorful_disks.{u_1, u_2} {ι : Type u_1} {κ : Type u_2} [Finite ι] [Finite κ] (c : ι → EuclideanSpace ℝ (Fin 2))
+  (r : ι → ℝ) (hr : ∀ (i : ι), 0 ≤ r i) (d : κ → EuclideanSpace ℝ (Fin 2)) (s : κ → ℝ) (hs : ∀ (j : κ), 0 ≤ s j)
+  (cross : ∀ (i : ι) (j : κ), (closedBall (c i) (r i) ∩ closedBall (d j) (s j)).Nonempty) :
+  (∃ P, P.card ≤ 4 ∧ ∀ (i : ι), ∃ p ∈ P, p ∈ closedBall (c i) (r i)) ∨
+    ∃ P, P.card ≤ 4 ∧ ∀ (j : κ), ∃ p ∈ P, p ∈ closedBall (d j) (s j)
+'G.colorful_disks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G.witness_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

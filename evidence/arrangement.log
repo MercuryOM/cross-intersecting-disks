@@ -1,0 +1,8 @@
+all pairs 171 min slack 2985215578405439 candidates 361 unique 202 maximal 28 Counter({10: 19, 5: 6, 4: 3})
+triples 4060 maximum covered 18 4 witness (0-based) [(4, 7, 1), (1, 7, 1), (1, 4, 1), (0, 10, 1)]
+Counter({'certificates': 402, 'deficit equal': 402}) distinct 402 all forbidden 402 unlisted 0
+plus 5 8 hits [3, 4, 5, 8]
+plus 2 8 hits [2, 6, 7, 8]
+plus 2 5 hits [2, 5, 9, 10]
+plus 1 11 hits [1, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+PASS arrangement and weights

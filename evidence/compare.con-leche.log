@@ -1,0 +1,8 @@
+con-leche: stats: phases: parse 1.2s (index 0.0s), check 261.0s
+con-leche: stats: check pool: 261.052s wall, 4 workers, 30582 records, busy 1035.438s (99.1%); tail 4.412s after the last start, 4 busy then, 9.092s worker-time in it (51.5%)
+con-leche: stats: phases: parse 262.5s (index 0.0s), check 1.3s
+con-leche: stats: check pool: 1.325s wall, 4 workers, 17804 records, busy 5.268s (99.3%); tail 0.019s after the last start, 4 busy then, 0.055s worker-time in it (70.0%)
+con-leche: accepted 17803 declarations, 3 axioms justified by the solution full.ndjson (30582 declarations accepted) (--verified)
+con-leche: axiom AuditG.solution justified by the solution
+con-leche: axiom AuditG.tight justified by the solution
+con-leche: axiom AuditG.both justified by the solution

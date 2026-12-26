@@ -1,0 +1,63 @@
+Lean (version 4.38.0-rc1, x86_64-w64-windows-gnu, commit 4b0b4e960f459d46bcc702df65fcda065cba602f, Release)
+mathlib c27054354a5b5b5c99b64672e14ffaab7d8ba28b
+plausible b6d76426a778d5a133956ce483e1f182583dd974
+LeanSearchClient fe9ef9afdd6d2b6ac9d7923d4a9c7f3c217fb830
+importGraph 5367cb7fd6fc27cccab7924403700b02f1b04304
+proofwidgets a4e31287812b336da4157acba693ada59c2db9f8
+aesop 81b3292c3757f0e7ba906c9ddfd36aa22f6bccd6
+Qq 4169ba6aae5abe976d4bebcbc72b1c5172e10cec
+batteries 8002ef06ee5effdaac88429206cffe6a99bd5bfc
+Cli 9fa0fa47ad078749f0fb4d8de1ba707bf5bdda01
+root_gen exit 0 seconds 0.06
+lower_gen exit 0 seconds 0.05
+cert_gen exit 0 seconds 0.06
+regenerated 17 byte-identical
+Statement exit 0 seconds 3.37
+Core exit 0 seconds 4.34
+Poly exit 0 seconds 4.44
+Small exit 0 seconds 4.76
+Sat exit 0 seconds 4.82
+IntDisk exit 0 seconds 4.92
+Sphere exit 0 seconds 5.92
+Clip exit 0 seconds 4.49
+Raw exit 0 seconds 4.21
+Mass exit 0 seconds 4.96
+Optimize exit 0 seconds 4.45
+Lower exit 0 seconds 5.6
+Scaled exit 0 seconds 5.06
+Vertex exit 0 seconds 6.13
+Tetra exit 0 seconds 5.72
+Balance exit 0 seconds 9.58
+Walk exit 0 seconds 6.35
+Support exit 0 seconds 6.78
+Reduce exit 0 seconds 6.83
+Frame exit 0 seconds 6.04
+Layout exit 0 seconds 6.78
+Face exit 0 seconds 8.34
+Rays exit 0 seconds 5.56
+Batch0 exit 0 seconds 52.53
+Batch10 exit 0 seconds 42.8
+Switch exit 0 seconds 6.69
+Batch11 exit 0 seconds 48.65
+Endpoint exit 0 seconds 5.46
+Cover exit 0 seconds 6.08
+Bridge exit 0 seconds 7.22
+Batch1 exit 0 seconds 75.47
+Tables exit 0 seconds 13.89
+Root exit 0 seconds 6.71
+Batch4 exit 0 seconds 40.69
+Batch3 exit 0 seconds 50.71
+Widths exit 0 seconds 10.83
+Batch2 exit 0 seconds 55.79
+Arc exit 0 seconds 8.71
+SmallAngle exit 0 seconds 6.53
+Batch5 exit 0 seconds 49.99
+Batch6 exit 0 seconds 34.68
+Batch7 exit 0 seconds 32.54
+Near exit 0 seconds 20.58
+Batch8 exit 0 seconds 48.72
+Batch9 exit 0 seconds 46.18
+Complete exit 0 seconds 6.45
+Natural exit 0 seconds 6.35
+Independent exit 0 seconds 7.55
+PASS 48 modules including Statement and Independent

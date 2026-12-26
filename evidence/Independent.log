@@ -1,0 +1,16 @@
+'AuditG.exactSites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AuditG.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AuditG.tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AuditG.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AuditG.Upper : Prop :=
+∀ (F H : Family), Disks F → Disks H → Cross F H → Pierce 4 F ∨ Pierce 4 H
+def AuditG.Sharp : Prop :=
+∃ F H, Positive F ∧ Positive H ∧ Cross F H ∧ ¬(Pierce 3 F ∨ Pierce 3 H)
+def AuditG.Pierce : ℕ → Family → Prop :=
+fun n F => ∃ p, ∀ D ∈ F, ∃ i, p i ∈ D
+def AuditG.Disks : Family → Prop :=
+fun F => Set.Finite F ∧ ∀ D ∈ F, ∃ c r, 0 ≤ r ∧ D = Metric.closedBall c r
+def AuditG.Positive : Family → Prop :=
+fun F => Set.Finite F ∧ ∀ D ∈ F, ∃ c r, 0 < r ∧ D = Metric.closedBall c r
+def AuditG.Cross : Family → Family → Prop :=
+fun F H => ∀ D ∈ F, ∀ C ∈ H, (D ∩ C).Nonempty

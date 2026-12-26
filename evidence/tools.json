@@ -1,0 +1,25 @@
+{
+  "python": "3.13.7",
+  "git": "2.51.0.windows.1",
+  "lean": "Lean (version 4.38.0-rc1, x86_64-w64-windows-gnu, commit 4b0b4e960f459d46bcc702df65fcda065cba602f, Release)",
+  "exporter": "lean4export 3.2.0",
+  "executable_sha256_windows_x86_64": {
+    "lean": "dcc9d64914cd4a9fa844f6ae90d40501befae98e99d7c0cd0b52c318a851c29e",
+    "leanexport": "4acbbbf767ffbc743da4622147cb787700d6bd6863493b7587d33f104fbfc22e",
+    "leanchecker": "b710627f6698097896cb4372fd019e9259425da59fdbcb1b4d01d14fd539c9fc",
+    "leanchecker-paranoid": "ac3ea694325e9814b0374daa291666eac49c6826d9ad9cf0068ddb906ce82770",
+    "con-ron": "b7a33a5972c733206a86c5b2ccab8ba89aa0a654e34a5d27bf0ab1c1736ba0c5",
+    "con-leche": "6f2a1dbb36fa7364b4292801b63727fa488a76ed7188b2732b995868f67a1675"
+  },
+  "source_locations": {
+    "mathlib": "https://github.com/leanprover-community/mathlib4",
+    "plausible": "https://github.com/leanprover-community/plausible",
+    "LeanSearchClient": "https://github.com/leanprover-community/LeanSearchClient",
+    "importGraph": "https://github.com/leanprover-community/import-graph",
+    "proofwidgets": "https://github.com/leanprover-community/ProofWidgets4",
+    "aesop": "https://github.com/leanprover-community/aesop",
+    "Qq": "https://github.com/leanprover-community/quote4",
+    "batteries": "https://github.com/leanprover-community/batteries",
+    "Cli": "https://github.com/leanprover/lean4-cli"
+  }
+}
