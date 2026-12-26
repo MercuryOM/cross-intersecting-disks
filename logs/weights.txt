@@ -1,0 +1,5 @@
+Each inner disk excludes every pair of outer disks: 360
+With all inner disks one cannot touch any outer disk: 9 more exclusions
+forbidden outer triples 33 potential masks 133
+outer disks hit by one / two points at most: 5 8
+PASS, exclusions 402

@@ -1,0 +1,3 @@
+direct Counter({'edges': 1482, 'rays': 1072, 'systems': 154})
+faces, multiplicities retained Counter({'edges': 26483, 'rays': 5792, 'systems': 1448, 'valid': 181, 'empty': 59})
+PASS

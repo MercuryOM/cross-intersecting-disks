@@ -1,0 +1,6 @@
+thresholds passed; 51 < angle(4770) < 52
+direct.txt SHA256 ceb1d1440fb82817cc98388b6d9fa73b76fcddf8db78193cbeb70a5b6ceda5c3
+direct {'systems': 154, 'intervals': 1938, 'min_ppb': 57135, 'E': 57, 'T': 20}
+faces.txt SHA256 87c0f90977fa2acbe1e3df201e7ecce4b4e30aeb0d32d661dda855d5e967fde0
+additional support {'layouts': 181, 'systems': 1412, 'intervals': 25829, 'min_ppb': 479313, 'excluded': 59}
+PASS
