@@ -1,4 +1,30 @@
-# Four points suffice for one colour of cross-intersecting disks
+# Four points pierce one colour of cross-intersecting disks
+
+**MercuryOM · v2.0 · Lean 4 proof**
+
+For finite red and blue families of closed planar disks with every red disk meeting every blue disk, at most **four points** suffice to hit all disks of one colour. Four is sharp. The new proof includes a 19-disk lower example and a revised upper certificate. See Natural.lean.
+
+## Formal verification
+
+[Proof directory](Lean-v2.0/) · 101 Lean files. The Lean sources match the audited snapshot byte for byte. The Windows build helper defaults to a local package directory. For replay use Windows, elan with the pinned toolchain, Python 3 with assertions enabled, and PowerShell from this directory:
+
+    cd Lean-v2.0
+    lake update
+    lake exe cache get
+    $env:G_PACKAGES = (Resolve-Path .lake/packages).Path
+    python -X utf8 -B audit.py
+
+The project audit rebuilt local modules against cached mathlib, examined theorem statements and axiom dependencies, and replayed exports with leanchecker, con-leche and con-ron. Only the standard axioms propext, Classical.choice and Quot.sound were allowed. The bundled driver does not necessarily run every independent check. The audit does not establish novelty or constitute peer review.
+
+AI systems assisted research, proof writing, implementation and checking. Gemini contributed to earlier lemmas. In the simplified proof, tool restrictions for six delegated tasks were not enforced. No tool use was observed there and the relevant lemmas were rewritten independently. Original work © MercuryOM. All rights reserved. Third-party dependencies retain their own terms.
+
+---
+
+## Historical notes for the previous release
+
+The status, scripts and checksums described below refer to the earlier version only.
+
+Four points suffice for one colour of cross-intersecting disks
 
 **MercuryOM** · Research manuscript, Lean 4 proof and exact certificates · 26 December 2026
 
